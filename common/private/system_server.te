@@ -20,3 +20,6 @@ add_service(system_server, lmo_freeform_service);
 
 # Game space
 add_service(system_server, game_space_service);
+
+# Obscura
+add_service(system_server, obscura_service);

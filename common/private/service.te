@@ -2,5 +2,9 @@ type adbroot_service,                   service_manager_type;
 type pocket_service, system_api_service, system_server_service, service_manager_type;
 type app_lock_service, system_api_service, system_server_service, service_manager_type;
 type lmo_freeform_service, system_api_service, system_server_service, service_manager_type;
+
 # Game space
 type game_space_service, system_api_service, system_server_service, service_manager_type;
+
+# Obscura
+type obscura_service, system_api_service, system_server_service, service_manager_type;

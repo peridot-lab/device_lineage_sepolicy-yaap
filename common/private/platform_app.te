@@ -10,3 +10,6 @@ allow platform_app sysfs_thermal:file r_file_perms;
 
 # Allow SystemUI to set touch sensitivity prop
 allow platform_app debug_prop:property_service set;
+
+# Obscura
+allow platform_app obscura_service:service_manager find;

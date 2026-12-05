@@ -5,6 +5,11 @@ allow system_server pocket_service:service_manager { add find };
 allow system_server pocket_judge_sysfs:dir search;
 allow system_server pocket_judge_sysfs:file rw_file_perms;
 
+# CachedAppOptimizer
+allow system_server audioserver_tmpfs:file rw_file_perms;
+allow system_server tmpfs:file rw_file_perms;
+allow system_server zygote_tmpfs:file rw_file_perms;
+
 # Use HALs
 hal_client_domain(system_server, hal_lineage_touch)
 hal_client_domain(system_server, hal_lineage_powershare)

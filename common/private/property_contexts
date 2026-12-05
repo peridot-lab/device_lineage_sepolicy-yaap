@@ -13,6 +13,9 @@ persist.sys.spoof.                     u:object_r:custom_version_prop:s0
 persist.sys.pihooks.                   u:object_r:custom_version_prop:s0
 persist.sys.pixelprops.                u:object_r:custom_version_prop:s0
 
+# Play Integrity staging props read by bionic in DroidGuard
+persist.sys.pif.                       u:object_r:pif_prop:s0
+
 # Custom version
 ro.yaap.build.version                  u:object_r:custom_version_prop:s0
 ro.yaap.build.date                     u:object_r:custom_version_prop:s0

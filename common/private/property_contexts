@@ -20,3 +20,4 @@ ro.yaap.buildtyp                       u:object_r:custom_version_prop:s0
 ro.yaap.fingerprint                    u:object_r:custom_version_prop:s0
 ro.yaap.version                        u:object_r:custom_version_prop:s0
 ro.yaap.device                         u:object_r:custom_version_prop:s0
+ro.modversion                          u:object_r:custom_version_prop:s0

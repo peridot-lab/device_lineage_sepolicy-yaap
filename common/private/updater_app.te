@@ -31,3 +31,4 @@ get_prop(updater_app, default_prop)
 get_prop(updater_app, build_prop)
 
 #set_prop(updater_app, recovery_update_prop)
+get_prop(updater_app, custom_version_prop)

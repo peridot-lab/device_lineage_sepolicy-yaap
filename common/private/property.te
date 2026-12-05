@@ -1,1 +1,4 @@
 #type recovery_update_prop, property_type, extended_core_property_type;
+
+# Custom version
+system_internal_prop(custom_version_prop)

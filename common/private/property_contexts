@@ -7,3 +7,8 @@ ro.telephony.use_old_mnc_mcc_format    u:object_r:telephony_config_prop:s0
 
 # Recovery update
 #persist.vendor.recovery_update         u:object_r:recovery_update_prop:s0
+
+# Play Integrity staging props and the DroidGuard overrides built from them
+persist.sys.pif.                       u:object_r:pif_prop:s0
+ro.appcompat_override.                 u:object_r:pif_prop:s0
+sys.pif.overrides                      u:object_r:pif_prop:s0 exact

@@ -20,3 +20,6 @@ add_service(system_server, lmo_freeform_service);
 
 # Game space
 add_service(system_server, game_space_service);
+
+# Stage the Play Integrity props that bionic serves to DroidGuard
+set_prop(system_server, pif_prop)
